@@ -3089,3 +3089,21 @@ button:focus-visible {
     transition: none !important;
   }
 }
+
+.ddu-faq {
+  display: grid;
+  gap: 12px;
+}
+.ddu-faq details {
+  border: 1px solid currentColor;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+.ddu-faq summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.ddu-faq p {
+  margin: 12px 0 0;
+  line-height: 1.6;
+}
