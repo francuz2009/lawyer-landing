@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://francuz2009.github.io/lawyer-landing/sitemap.xml

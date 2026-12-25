@@ -63,10 +63,14 @@
             "@type": "LegalService",
             "name": "В основании права — персональная юридическая практика",
             "description": "Судебный юрист: строительство, недвижимость, договорные и арбитражные споры. Оценка перспектив судебного спора, правовые заключения, экспертиза договоров, претензии, процессуальные документы, судебная стратегия.",
-            "areaServed": ["Краснодар", "RU"],
+            "areaServed": [
+              "Краснодар",
+              "RU"
+            ],
             "telephone": "+79094655000",
             "email": "vygovskii_evgenii@mail.ru",
-            "url": "https://francuz2009.github.io/lawyer-landing/"
+            "url": "https://francuz2009.github.io/lawyer-landing/",
+            "@id": "https://francuz2009.github.io/lawyer-landing/#legal-service"
           },
           {
             "@type": "FAQPage",
@@ -102,8 +106,34 @@
                   "@type": "Answer",
                   "text": "После согласования объема, цены и порядка оплаты."
                 }
+              },
+              {
+                "@type": "Question",
+                "name": "С чего начать разбор судебного спора?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Подготовьте краткую хронологию, договор и переписку с другой стороной. На оценке судебных перспектив можно обсудить доказательства, риски и дальнейшие действия."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Какие споры можно обсудить с юристом?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Можно обратиться по вопросам долевого строительства, строительных и имущественных споров, а также споров в арбитражном суде. Для споров с застройщиком есть отдельная страница о ДДУ."
+                }
               }
-            ]
+            ],
+            "@id": "https://francuz2009.github.io/lawyer-landing/#faq"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://francuz2009.github.io/lawyer-landing/#webpage",
+            "url": "https://francuz2009.github.io/lawyer-landing/",
+            "inLanguage": "ru",
+            "about": {
+              "@id": "https://francuz2009.github.io/lawyer-landing/#legal-service"
+            }
           }
         ]
       }
@@ -1047,6 +1077,24 @@
               <div class="faq-answer-inner">
                 <p>После согласования объема, цены и порядка оплаты.</p>
               </div>
+            </div>
+          </div>
+          <div class="faq-item" data-rv>
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-a5">
+              С чего начать разбор судебного спора?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-a5" role="region">
+              <div class="faq-answer-inner"><p>Подготовьте краткую хронологию, договор и переписку с другой стороной. На оценке судебных перспектив можно обсудить доказательства, риски и дальнейшие действия.</p></div>
+            </div>
+          </div>
+          <div class="faq-item" data-rv>
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-a6">
+              Какие споры можно обсудить с юристом?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-a6" role="region">
+              <div class="faq-answer-inner"><p>Можно обратиться по вопросам долевого строительства, строительных и имущественных споров, а также споров в арбитражном суде. Для споров с застройщиком есть отдельная страница о ДДУ.</p></div>
             </div>
           </div>
         </div>
